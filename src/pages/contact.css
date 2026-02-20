@@ -121,4 +121,8 @@
   border-radius:14px; font-weight:700;
 }
 
-/* Reuse of your button style is assumed (btn / btn--gold) */
+textarea {
+  resize: none;
+}
+
+

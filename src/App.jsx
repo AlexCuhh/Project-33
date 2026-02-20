@@ -1,15 +1,14 @@
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home.jsx";
 import Fleet from "./pages/Fleet.jsx";
-import FullFleet from "./pages/FullFleet.jsx";   // if you created this page
+import FullFleet from "./pages/FullFleet.jsx";   
 import Contact from "./pages/Contact.jsx";
 import Quotes from "./pages/Quotes.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import Admin from "./pages/Admin.jsx";
 import Login from "./pages/Login.jsx";
-
-
+import BookNow from "./pages/BookNow";
 
 export default function App() {
   return (
@@ -23,6 +22,7 @@ export default function App() {
         <Route path="/quotes" element={<Quotes />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/book" element={<BookNow />} />
       </Routes>
       <Footer />
     </>
