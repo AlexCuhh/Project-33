@@ -12,6 +12,7 @@ import BookNow from "./pages/BookNow";
 import CustomerSignup from "./pages/CustomerSignup";
 import CustomerLogin from "./pages/CustomerLogin";
 import CustomerProfile from "./pages/CustomerProfile";
+import Chatbot from "./pages/Chatbot";
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
         <Route path="/customer-login" element={<CustomerLogin />} />
         <Route path="/customer-profile" element={<CustomerProfile />} />
       </Routes>
+      <Chatbot />
       <Footer />
     </>
   );
